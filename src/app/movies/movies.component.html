@@ -1,0 +1,19 @@
+<div class="container mt-4">
+  <h2>Catálogo de Películas</h2>
+
+  <div class="row">
+    @for (movie of movies; track movie.id) {
+      <div class="col-md-4 mb-3">
+        <div class="card">
+          <img [src]="movie.cover" class="card-img-top" alt="Portada">
+
+          <div class="card-body">
+            <h5>{{ movie.title }}</h5>
+            <p>{{ movie.synopsis }}</p>
+            <p><strong>Año:</strong> {{ movie.year }}</p>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
